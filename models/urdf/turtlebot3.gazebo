@@ -19,7 +19,13 @@
         <material>Gazebo/Yellow</material>
     </gazebo>
 
-    <gazebo reference="${namespace}caster_back_link"  >
+    <gazebo reference="${namespace}caster_back_right_link"  >
+        <mu1>0.000002</mu1>
+        <mu2>0.000002</mu2>
+        <material>Gazebo/Blue</material>
+    </gazebo>
+
+    <gazebo reference="${namespace}caster_back_left_link"  >
         <mu1>0.000002</mu1>
         <mu2>0.000002</mu2>
         <material>Gazebo/Blue</material>
@@ -31,7 +37,7 @@
             <right_joint>${namespace}wheel_right_joint</right_joint>
             <left_joint>${namespace}wheel_left_joint</left_joint>
 
-            <wheel_separation>0.16</wheel_separation>
+            <wheel_separation>0.288</wheel_separation>
             <wheel_radius>0.033</wheel_radius>
 
             <max_linear_acceleration>10.0</max_linear_acceleration>

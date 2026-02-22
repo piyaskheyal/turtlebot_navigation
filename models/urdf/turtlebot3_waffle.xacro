@@ -291,4 +291,6 @@
   </joint>
   <link name="${namespace}camera_depth_optical_frame"/>
 
+  <xacro:include filename="$(find turtlebot_navigation)/models/urdf/turtlebot3.gazebo"/>
+
 </robot>
