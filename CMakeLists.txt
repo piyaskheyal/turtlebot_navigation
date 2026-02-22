@@ -13,7 +13,7 @@ find_package(urdf REQUIRED)
 # find_package(<dependency> REQUIRED)
 
 install(
-  DIRECTORY launch models parameters
+  DIRECTORY launch models parameters worlds config
   DESTINATION share/${PROJECT_NAME}
 )
 
