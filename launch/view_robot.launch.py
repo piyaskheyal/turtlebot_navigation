@@ -6,9 +6,9 @@ from launch_ros.actions import Node
 import xacro
 
 def generate_launch_description():
-    robotXacroName='turtlebot3_burger'
+    robotXacroName='turtlebot3_waffle'
     namePackage='turtlebot_navigation'
-    modelFileRelativePath='models/urdf/turtlebot3_burger.xacro'
+    modelFileRelativePath='models/urdf/turtlebot3_waffle.xacro'
     pathModelFile=os.path.join(get_package_share_directory(namePackage),modelFileRelativePath)
     
     robotDescription=xacro.process_file(pathModelFile).toxml()
